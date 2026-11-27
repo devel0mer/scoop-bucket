@@ -1,16 +1,16 @@
 {
-  "version": "0.2.0",
-  "description": "Strictly read-only Go CLI to audit AWS non-human identities (NHI) and AI agents",
+  "version": "0.2.1",
+  "description": "Which AI agents and non-human identities are running in your AWS account — strictly read-only Go CLI",
   "homepage": "https://github.com/devel0mer/nhilens",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/devel0mer/nhilens/releases/download/v0.2.0/nhilens_0.2.0_windows_amd64.zip",
-      "hash": "f28bfa84575c881c1f8438a9c1929ae74f940c1e789ffc5872759a8a88320b38"
+      "url": "https://github.com/devel0mer/nhilens/releases/download/v0.2.1/nhilens_0.2.1_windows_amd64.zip",
+      "hash": "7a198c3cd87e9a98ee14667639d0a80c44d2baccb3f505e10338dc1745e49b76"
     },
     "arm64": {
-      "url": "https://github.com/devel0mer/nhilens/releases/download/v0.2.0/nhilens_0.2.0_windows_arm64.zip",
-      "hash": "4c2c401e4ea9cce04f19c3c53ea9acc91bb7676c12b31299c3f33f7d852ae04e"
+      "url": "https://github.com/devel0mer/nhilens/releases/download/v0.2.1/nhilens_0.2.1_windows_arm64.zip",
+      "hash": "e8ce1cfbc49b100cf43334b21e8df2d23e8322e70c790c135063d01a0fec5b08"
     }
   },
   "bin": "nhilens.exe",
